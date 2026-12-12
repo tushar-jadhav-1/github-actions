@@ -1,14 +1,14 @@
-name: Second workflow
+name: Second Workflow
   on: push
   jobs:
     Software-job:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu
     steps:
       - name: Hello software 
         run: echo "Welcome to software developer"
-        
+
     Backend-job:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu
     steps:
       - name: Hello Backend Developer 
         run: echo "start coding in backend"
