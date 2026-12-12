@@ -6,8 +6,7 @@ name: Second workflow
     steps:
       - name: Hello software 
         run: echo "Welcome to software developer"
-      - name: echo "start for coding"
-
+        
     Backend-job:
     runs-on: ubuntu-latest
     steps:
