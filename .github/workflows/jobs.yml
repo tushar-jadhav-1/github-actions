@@ -19,7 +19,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: validate js file
-        run: test -f script.html
+        run: test -f script.js
 
   validate-code:
     runs-on: Ubuntu-latest
