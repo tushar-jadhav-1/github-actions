@@ -1,0 +1,8 @@
+name: Basic Workflow
+on: push
+jobs:
+  basic-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Basic Github Actions
+        run: echo "Hello this is basic workflow actions"
