@@ -6,3 +6,11 @@ jobs:
     steps:
       - name: Basic Github Actions
         run: echo "Hello this is basic workflow actions"
+  
+  Advance-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Advance Github Actions
+        run: echo "Hello this is advance workflow actions"
+      - name: All Github Actions
+        run: echo "All github asctions"
